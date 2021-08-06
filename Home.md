@@ -1,0 +1,1 @@
+Welcome to the android_kernel_collection_mt6750 wiki!
